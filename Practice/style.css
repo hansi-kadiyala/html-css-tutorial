@@ -1,0 +1,76 @@
+.odd{
+    color: blanchedalmond;
+    font: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.even{
+    color: rgb(221, 166, 98);
+}
+/*================Margin Styling=====================*/
+.box{
+    border:5px solid;
+    font-size: 5em;
+    width: 250px;
+    height: 250px;
+    margin: auto;
+
+}
+
+#box1{
+    background-color: rgb(231, 163, 163);
+}
+#box2{
+    background-color: rgb(225, 133, 225);
+}
+/*===============Float Styling=========================*/
+body{
+    display: flow-root;
+}
+#img1{
+    float: left;
+
+    margin: 60px;
+}
+#img2{
+    float: left;
+    margin-left: 30px;
+    clear: left;
+}
+/*==============Overflow How to use========================*/
+#flow{
+    border: 1px solid;
+    height: 25px;
+    overflow: hidden ;
+    overflow-clip-margin: 13px; /*only 13px overflowed content will be clipped*/
+}
+/*===================Display Styling=====================*/
+#dis{
+    background-color: aquamarine;
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+#spa{
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    display: inline;
+}
+
+.but{
+    background-color: rgb(220, 219, 184);
+    color: black;
+    border: none;
+    padding: 20px 30px;
+    font-family: "Times New Roman";
+    border-radius: 50px;
+    font-size: 30px;
+}
+
+.one{
+    display: flex;
+    justify-content: center;
+    border: 2px solid red;
+
+   }
