@@ -1,0 +1,49 @@
+.row{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 10px;
+
+}
+p{
+    margin-top:0;
+    margin-bottom: 0;
+    font-family: Arial;
+    
+}
+.img{
+    width: 50px;
+    height:50px;
+    border-radius: 100%;
+    margin-right: 15px;
+    object-fit: cover;
+}
+.info{
+    width:200px;
+}
+.but{
+    background-color: rgb(29, 155, 240);
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.name{
+    font-style: bold;
+    font-size: 20px;
+    margin-bottom: 3px;
+}
+.handle{
+    color: rgb(150, 150, 150);
+    margin-bottom: 5px;
+}
+.cat{
+    font-size: 16px;
+    color: rgb(150, 150, 150);
+}

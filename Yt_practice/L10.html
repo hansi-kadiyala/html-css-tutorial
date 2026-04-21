@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        p{
+            margin-top: 0;
+            margin-bottom: 0;
+            font-family: Arial;
+        }
+        .pic{
+            height:200px;
+            width:200px;
+            object-fit: cover;
+            margin-bottom: 12px;
+        }
+
+        .profile{
+            border-radius: 14px;
+            height: 30px;
+            width:28px;
+            object-fit: cover;
+            
+
+    
+        }
+        .text{
+            
+            color: rgb(100,100,100);
+        }
+        .name{
+            font-size: 18px;
+            font-family: Arial;
+            font-weight: bold;
+            padding: 0;
+
+        }
+        .mutualfriends{
+            margin-left: 8px;
+            margin-bottom: 10px;
+        }
+        .add{
+            background-color:rgb(24,119,242);
+            color: rgb(243, 244, 247);
+            border: none;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 20px;
+            padding-right: 20px;
+            border-radius: 4px;
+            font-size: 16px;
+
+                    
+        }
+        .whole{
+            box-shadow: 0 0 5px rgba(0,0,0,0.3);
+            display: inline-block;
+            margin-right: 15px;
+            vertical-align: top;
+            width: 200px;
+        }
+        .page-grid{
+
+        display:grid;
+        grid-template-columns: 200px 200px 200px;
+        column-gap: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-grid">
+        <div class="whole">
+        <img class="pic" src="dore.jpg">
+    
+        <p class="name"> Doremon </p>
+        <div class="mutualfriends">
+            <img class="profile" src="Nobita.jpg">
+            <p class="text"> 2 mutual friends</p>
+        </div>
+        
+        <button class="add">Add Friend</button>
+    </div>
+    <div class="whole">
+        <img class="pic" src="shiz.jpg">
+    
+        <p class="name"> Shizuka </p>
+        <div class="mutualfriends">
+            <img class="profile" src="Nobita.jpg">
+            <p class="text"> 3 mutual friends</p>
+        </div>
+        
+        <button class="add">Add Friend</button>
+    </div>
+    <div class="whole">
+        <img class="pic" src="gian.jpg">
+    
+        <p class="name"> Gian </p>
+        <div class="mutualfriends">
+            <img class="profile" src="Nobita.jpg">
+            <p class="text"> 4 mutual friends</p>
+        </div>
+        
+        <button class="add">Add Friend</button>
+    </div>
+    
+    </div>
+    
+</body>
+</html>
