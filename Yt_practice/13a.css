@@ -1,0 +1,23 @@
+.section1{
+    display: flex;
+    flex-direction: row;
+    height: 50px;
+}
+.item1{
+   background-color: lightpink; 
+   width: 100px;
+   display: flex;
+   align-items: center;
+   flex-direction: row;
+   justify-content: space-around;
+}
+.itemin{
+    background-color: black;
+    color: white;
+    
+}
+.item2{
+    background-color: lightblue;
+    width: 200px;
+
+}

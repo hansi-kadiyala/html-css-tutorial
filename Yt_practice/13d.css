@@ -1,0 +1,70 @@
+.whole{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    width: 300px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.25);
+    border-radius: 4px;
+    margin-top: 20px;
+    margin-left: 20px;
+    
+}
+.txt{
+    font-size: 10px;
+    font-family: Arial;
+    color: rgb(173, 172, 172);
+}
+.section{
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+    height:80px;
+    align-items: center;
+
+}
+.left-section{
+    width:50px;
+    
+}
+.pic{
+    border-radius: 200px;
+    width:35px;
+}
+.right-section{
+    flex:1;
+    
+}
+.row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+.item1{
+    font-style: bold;
+    font-size: 15px;
+    font-family: Arial;
+    font-weight: bold;
+}
+.item2{
+    font-size:9px;
+    color:rgb(173, 170, 170)
+    
+}
+.text1{
+    font-family: Arial;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom:5px;
+    color:black
+    
+    
+}
+.text2{
+    font-family: Arial;
+    font-size: 10px;
+    color:rgb(173, 170, 170)
+    
+}
