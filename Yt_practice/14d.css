@@ -1,0 +1,50 @@
+body{
+    
+    height: 3000px;
+}
+.sb{
+    background-color: rgb(58, 84, 18);
+    color: white;
+    position:fixed;
+    bottom:0;
+    width:100px;
+    right:0;
+    top:0;
+}
+.overlay{
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    position: fixed;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+.mod1{
+    font-weight: bold;
+    font-size: 25px;
+    font-family:Roboto;
+}
+.mod2{
+    font-size: 15px;
+    font-family:Roboto;
+    color:rgb(121, 120, 120);
+    margin-top: 5px;
+    margin-bottom: 5px;
+    
+}
+.mod{
+    
+    margin-bottom: 4px;
+    width: 300px;
+    background-color: white;
+    margin-bottom: 3px;
+    border-radius: 5px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+    padding-right: 15px;     
+}
